@@ -1,0 +1,3 @@
+# Methodology correction
+Based on the user's supplied summaries, not independently verified transcripts. Nate Herk: reverse engineer output; one job, one trigger; choose freedom level; build verification loops; walk down models; Bike Method (iterate from feedback). This corrects the assumed mapping in original WORKFLOW §7 without rewriting the historical original. Cross-model testing remains unperformed. Four Cs: Context, Connections, Capabilities, Cadence. Kallaway: single subject/question, aligned visual/spoken/text hooks, distinctive visuals, evidence-based iteration.
+References supplied by recruiter: https://www.youtube.com/watch?v=onQoYdxWXdA ; https://www.youtube.com/watch?v=yysILVsfLFM ; https://www.youtube.com/watch?v=9KOtMsZ9I28
